@@ -8,4 +8,8 @@
 
 <img src="assets/body-03.svg" width="900" alt="03 · The Archive — languages, security, tools, AI">
 
+<img src="assets/body-04.svg" width="900" alt="04 · The Kick — contributions, commits, streak, calendar">
+
+<img src="assets/body-06.svg" width="900" alt="06 · The Endless Stairs — GitHub, LinkedIn, email, PES University">
+
 </div>
