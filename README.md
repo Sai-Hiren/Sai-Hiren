@@ -6,4 +6,6 @@
 
 <img src="assets/body-02.svg" width="900" alt="02 · The Variant — location, university, status, focus">
 
+<img src="assets/body-03.svg" width="900" alt="03 · The Archive — languages, security, tools, AI">
+
 </div>
