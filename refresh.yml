@@ -1,0 +1,34 @@
+name: refresh stats
+
+on:
+  schedule:
+    - cron: "17 4 * * *"      # daily, 04:17 UTC
+  workflow_dispatch:          # and on demand
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install fonttools
+
+      - name: Rebuild the stats section from live data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 build/refresh_stats.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "Sai Hiren"
+          git config user.email "saihiren05@users.noreply.github.com"
+          git add assets/body-04.svg build/stats.json
+          git diff --staged --quiet || git commit -m "refresh stats"
+          git push
