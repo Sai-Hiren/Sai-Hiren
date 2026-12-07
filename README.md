@@ -10,6 +10,14 @@
 
 <img src="assets/body-04.svg" width="900" alt="04 · The Kick — contributions, commits, streak, calendar">
 
-<img src="assets/body-06.svg" width="900" alt="06 · The Endless Stairs — GitHub, LinkedIn, email, PES University">
+<img src="assets/body-05.svg" width="900" alt="05 · The Nexus Event — thanks, a quote, and a market tape of contributions">
+
+<br>
+
+<a href="https://github.com/Sai-Hiren"><img src="assets/link-github.svg" width="285" height="70" alt="GitHub — @Sai-Hiren"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sai-hiren-075669451/"><img src="assets/link-linkedin.svg" width="285" height="70" alt="LinkedIn — sai-hiren-075669451"></a>
+&nbsp;
+<a href="mailto:saihiren05@gmail.com"><img src="assets/link-email.svg" width="285" height="70" alt="Email — saihiren05@gmail.com"></a>
 
 </div>
